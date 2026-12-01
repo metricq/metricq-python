@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased](https://github.com/metricq/metricq-python/tree/HEAD)
+
+[Full Changelog](https://github.com/metricq/metricq-python/compare/v6.0.0...HEAD)
+
+**Merged pull requests:**
+
+- build\(deps\): bump actions/download-artifact from 4 to 8 [\#211](https://github.com/metricq/metricq-python/pull/211) ([dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [v6.0.0](https://github.com/metricq/metricq-python/tree/v6.0.0) (2026-11-27)
 
 [Full Changelog](https://github.com/metricq/metricq-python/compare/v5.4.0...v6.0.0)
