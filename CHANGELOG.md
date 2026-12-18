@@ -6,12 +6,18 @@
 
 **Merged pull requests:**
 
-- Annotate the RPC response future to satisfy mypy 2.5 [\#213](https://github.com/metricq/metricq-python/pull/213) ([bmario](https://github.com/bmario))
+- ci: push changelog and release commits with GitHub App token [\#214](https://github.com/metricq/metricq-python/pull/214) ([bmario](https://github.com/bmario))
+- fix: annotate RPC response future to satisfy mypy 2.5 [\#213](https://github.com/metricq/metricq-python/pull/213) ([bmario](https://github.com/bmario))
+- fix: close connections when connecting inside `async with` fails [\#212](https://github.com/metricq/metricq-python/pull/212) ([bmario](https://github.com/bmario))
 - build\(deps\): bump actions/download-artifact from 4 to 8 [\#211](https://github.com/metricq/metricq-python/pull/211) ([dependabot[bot]](https://github.com/apps/dependabot))
 
 ## [v6.0.0](https://github.com/metricq/metricq-python/tree/v6.0.0) (2026-11-27)
 
 [Full Changelog](https://github.com/metricq/metricq-python/compare/v5.4.0...v6.0.0)
+
+**Breaking changes:**
+
+- feat!: rework CLI interface [\#203](https://github.com/metricq/metricq-python/pull/203) ([bmario](https://github.com/bmario))
 
 **Fixed bugs:**
 
@@ -26,7 +32,6 @@
 - build\(deps\): bump actions/checkout from 4 to 7 [\#206](https://github.com/metricq/metricq-python/pull/206) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps\): bump frabert/replace-string-action from 1.1 to 2.5 [\#205](https://github.com/metricq/metricq-python/pull/205) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps\): bump actions/upload-artifact from 4 to 7 [\#204](https://github.com/metricq/metricq-python/pull/204) ([dependabot[bot]](https://github.com/apps/dependabot))
-- Rework CLI interface [\#203](https://github.com/metricq/metricq-python/pull/203) ([bmario](https://github.com/bmario))
 
 ## [v5.4.0](https://github.com/metricq/metricq-python/tree/v5.4.0) (2024-12-19)
 
@@ -50,13 +55,13 @@
 
 **Merged pull requests:**
 
-- feat: python3.13 support [\#202](https://github.com/metricq/metricq-python/pull/202) ([devmaxde](https://github.com/devmaxde))
-- feat: metricq\_syslog\_option [\#201](https://github.com/metricq/metricq-python/pull/201) ([devmaxde](https://github.com/devmaxde))
+- feat: add Python 3.13 support [\#202](https://github.com/metricq/metricq-python/pull/202) ([devmaxde](https://github.com/devmaxde))
+- feat: add --syslog option [\#201](https://github.com/metricq/metricq-python/pull/201) ([devmaxde](https://github.com/devmaxde))
 - feat\(time\_aggregate\): mean\_sum return NaN [\#198](https://github.com/metricq/metricq-python/pull/198) ([floork](https://github.com/floork))
-- feat\(agent\): redacted url [\#197](https://github.com/metricq/metricq-python/pull/197) ([floork](https://github.com/floork))
-- bug: updating the github action to newest version [\#196](https://github.com/metricq/metricq-python/pull/196) ([devmaxde](https://github.com/devmaxde))
-- feat: standardized CLI [\#193](https://github.com/metricq/metricq-python/pull/193) ([devmaxde](https://github.com/devmaxde))
-- bug: protoc updated version naming conventions [\#190](https://github.com/metricq/metricq-python/pull/190) ([devmaxde](https://github.com/devmaxde))
+- feat\(agent\): add redacted URL [\#197](https://github.com/metricq/metricq-python/pull/197) ([floork](https://github.com/floork))
+- ci: update GitHub Actions to newest versions [\#196](https://github.com/metricq/metricq-python/pull/196) ([devmaxde](https://github.com/devmaxde))
+- feat: add standardized CLI options [\#193](https://github.com/metricq/metricq-python/pull/193) ([devmaxde](https://github.com/devmaxde))
+- fix: handle new protoc version naming convention [\#190](https://github.com/metricq/metricq-python/pull/190) ([devmaxde](https://github.com/devmaxde))
 
 ## [v5.3.0](https://github.com/metricq/metricq-python/tree/v5.3.0) (2023-06-27)
 
