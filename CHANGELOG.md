@@ -6,6 +6,7 @@
 
 **Merged pull requests:**
 
+- Annotate the RPC response future to satisfy mypy 2.5 [\#213](https://github.com/metricq/metricq-python/pull/213) ([bmario](https://github.com/bmario))
 - build\(deps\): bump actions/download-artifact from 4 to 8 [\#211](https://github.com/metricq/metricq-python/pull/211) ([dependabot[bot]](https://github.com/apps/dependabot))
 
 ## [v6.0.0](https://github.com/metricq/metricq-python/tree/v6.0.0) (2026-11-27)
