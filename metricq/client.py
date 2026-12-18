@@ -243,7 +243,15 @@ class Client(Agent):
                 pass
 
         """
-        await self.connect()
+        try:
+            await self.connect()
+        except BaseException:
+            # `__aexit__` is not called if `__aenter__` raises. Close whatever
+            # `connect` managed to open, otherwise the (robust) connection stays
+            # alive in the background and e.g. keeps holding the exclusive RPC queue
+            # of this token, which makes every retry with the same token fail.
+            await self.stop(silent=True)
+            raise
 
         return self
 

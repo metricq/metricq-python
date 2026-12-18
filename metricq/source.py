@@ -127,12 +127,13 @@ class Source(DataClient):
         Triggers a stop for the source task and waits for it to complete in addition to
         :meth:`DataClient.teardown()`.
         """
-        logger.debug("stopping Source.task")
-        assert self._task is not None
-        assert self.task_stop_future is not None
-        self.task_stop_future.set_result(None)
-        # Wait for the task to complete before actually closing the connections etc.
-        await self._task
+        # The task only exists if `connect` ran to completion.
+        if self._task is not None:
+            logger.debug("stopping Source.task")
+            assert self.task_stop_future is not None
+            self.task_stop_future.set_result(None)
+            # Wait for the task to complete before actually closing the connections etc.
+            await self._task
         await super().teardown()
 
     def __getitem__(self, id: Metric) -> SourceMetric:
