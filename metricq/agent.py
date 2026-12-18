@@ -455,7 +455,7 @@ class Agent(RPCDispatcher):
             content_type="application/json",
         )
 
-        request_future = None
+        request_future: Optional[asyncio.Future[JsonDict]] = None
 
         if response_callback is None:
             request_future = self._event_loop.create_future()
